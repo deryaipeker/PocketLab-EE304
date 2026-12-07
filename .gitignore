@@ -1,0 +1,38 @@
+# Keil uVision build and user-specific files
+*.uvguix.*
+*.uvoptx
+*.scvd
+*.build_log.htm
+*.dep
+*.d
+*.o
+*.crf
+*.axf
+*.hex
+*.bin
+*.elf
+*.lnp
+*.lst
+*.map
+*.htm
+*.iex
+*.tra
+*.fed
+*.bak
+Objects/
+Listings/
+RTE/
+
+# Python / PC companion app
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
