@@ -404,6 +404,16 @@
               <FileType>5</FileType>
               <FilePath>.\pwm_gen.h</FilePath>
             </File>
+            <File>
+              <FileName>signal_gen.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\signal_gen.c</FilePath>
+            </File>
+            <File>
+              <FileName>signal_gen.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\signal_gen.h</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>

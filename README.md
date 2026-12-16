@@ -28,16 +28,24 @@ In this project, we aim to build **PocketLab**, a simple digital oscilloscope an
 
 ```text
 PocketLab-EE304/
-├── firmware/     # STM32 CMSIS source code (Keil uVision 5)
-├── pc_app/       # Python waveform viewer
+├── firmware/
+│   ├── PocketLab.uvprojx   # Keil uVision 5 project (STM32F107VC, CMSIS)
+│   ├── main.c              # Interrupt-driven main application (EXTI + SysTick)
+│   ├── pwm_gen.c / .h      # TIM4 remapped PWM generator (PD12 output & PD13 LED)
+│   ├── signal_gen.c / .h   # DAC1 + TIM6 + DMA2 waveform generator (PA4)
+│   ├── delay.c / .h        # 1 ms SysTick & microsecond delay helper
+│   └── board.h             # EasyMx PRO v7 pin definitions
+├── pc_app/                 # Python waveform viewer (upcoming)
 ├── .gitignore
 └── README.md
 ```
 
-## Development Plan
+## Development Plan & Progress Log
 
-- **Week 3:** Project proposal and initial GitHub repository setup.
-- **Weeks 4–6:** Signal generation (`DAC` and `PWM`) and signal acquisition (`ADC` and `DMA`).
-- **Week 7 (Midterm):** `USART1` PC communication and waveform visualization.
-- **Weeks 8–10:** Onboard TFT display, user controls, EEPROM storage, and power management.
-- **Weeks 11–Final:** Full integration, testing with lab instruments, final report, and presentation.
+- [x] **Week 3:** Project proposal and initial GitHub repository setup.
+- [x] **Week 4 (Part 1):** Keil µVision CMSIS project skeleton, `TIM4` adjustable PWM output (`PD12`/`PD13`), and `PA0` `EXTI0` interrupt control.
+- [x] **Week 4 (Part 2):** `DAC1` (`PA4`) analog waveform generator (sine, square, triangle) driven by `TIM6` + `DMA2 Channel 3`, with joystick `EXTI` waveform/frequency selection and `PD8..PD10` status LEDs.
+- [ ] **Weeks 5–6:** Signal acquisition (`ADC1` + `TIM3` + `DMA1`) with loopback self-test and frequency/amplitude/duty-cycle measurements.
+- [ ] **Week 7 (Midterm):** `USART1` PC communication and live Python waveform visualization.
+- [ ] **Weeks 8–10:** Onboard TFT display, user controls, EEPROM storage, and power management.
+- [ ] **Weeks 11–Final:** Full integration, testing with lab instruments, final report, and presentation.
