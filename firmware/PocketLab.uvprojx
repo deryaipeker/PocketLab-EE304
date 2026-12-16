@@ -414,6 +414,16 @@
               <FileType>5</FileType>
               <FilePath>.\signal_gen.h</FilePath>
             </File>
+            <File>
+              <FileName>scope_adc.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\scope_adc.c</FilePath>
+            </File>
+            <File>
+              <FileName>scope_adc.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\scope_adc.h</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>
